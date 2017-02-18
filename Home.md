@@ -1,2 +1,2 @@
-## **Welcome to the ION wiki! **
+### Welcome to the ION wiki!
 
