@@ -72,12 +72,14 @@ Ionomy.com will provide hosting/vps for this project. (You may bring your own ho
 
 # Completed Bounties
 
-##Correct Artifacting and scaling issue on Linux QT Delivered in ION 2.0 Rebase
+##Correct Artifacting and scaling issue on Linux QT
 ###Bounty reward: 1500 ion
 
 **Visual Fixes** - Deliver visual fix to ion linux qt wallet (see examples). Visual bug is present on all versions of linux when compiling qt from source. Artifacting issue present on default theme. Dark theme will not scale properly.
 
 **Delivered options must include:** Ability to compile qt wallet under linux (Ubuntu 14.04 will be benchmark) and run without errors and correct visual scaling for the dark theme, and artifacting error for the default theme.
+
+**Delivered in ION 2.0 Rebase**
 
 ****
 
@@ -87,6 +89,8 @@ Ionomy.com will provide hosting/vps for this project. (You may bring your own ho
 **Multisig wallet addresses** - A multi-signature address is an address that is associated with more than one ECDSA private key. The simplest type is an m-of-n address - it is associated with n private keys, and sending bitcoins from this address requires signatures from at least m keys. A multi-signature transaction is one that sends funds from a multi-signature address.
 
 **Delivered options must include:** Full multi-sig integration into iond and ion qt wallets (Windows, Mac, Linux). At minimum must include 2-of-2 and 2-of-3 multisig wallet options. 
+
+**Delivered in ION 2.0 Rebase**
 
 ***
 
@@ -102,6 +106,7 @@ Ionomy.com will provide hosting/vps for this project. (You may bring your own ho
 **PrivateSend How-to:** https://www.dash.org/forum/threads/privatesend-what-is-how-to.8782/  
 **DarkSend Documentation:** https://www.dash.org/wp-content/uploads/2014/10/DarkSendDocumentation.pdf  
 
+**Delivered in ION 2.0 Rebase**
 
 ***
 
@@ -112,6 +117,7 @@ Ionomy.com will provide hosting/vps for this project. (You may bring your own ho
 
 **Delivered options must include:** Doublespend prevention. Masternode consensus, conflicting transactions and blocks are rejected. If a consensus cannot be reached, validation of the transaction occurs through standard block confirmation. Instant Send fees will be paid to the masternode network.
 
+**Delivered in ION 2.0 Rebase**
 ***
 
 **Bonus Bounty Reward for delivering ion-PrivateSend and ion-InstantSend send together:** 5000 ion
