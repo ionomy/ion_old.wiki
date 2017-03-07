@@ -72,7 +72,7 @@ Ionomy.com will provide hosting/vps for this project. (You may bring your own ho
 
 # Completed Bounties
 
-##Correct Artifacting and scaling issue on Linux QT
+##Correct Artifacting and scaling issue on Linux QT Delivered in ION 2.0 Rebase
 ###Bounty reward: 1500 ion
 
 **Visual Fixes** - Deliver visual fix to ion linux qt wallet (see examples). Visual bug is present on all versions of linux when compiling qt from source. Artifacting issue present on default theme. Dark theme will not scale properly.
@@ -81,7 +81,7 @@ Ionomy.com will provide hosting/vps for this project. (You may bring your own ho
 
 ****
 
-##Implement multisig
+##Implement multisig Delivered in ION 2.0 Rebase
 ###Bounty Reward: 7500 ion
 
 **Multisig wallet addresses** - A multi-signature address is an address that is associated with more than one ECDSA private key. The simplest type is an m-of-n address - it is associated with n private keys, and sending bitcoins from this address requires signatures from at least m keys. A multi-signature transaction is one that sends funds from a multi-signature address.
@@ -90,7 +90,7 @@ Ionomy.com will provide hosting/vps for this project. (You may bring your own ho
 
 ***
 
-##ion-PrivateSend
+##ion-PrivateSend Delivered in ION 2.0 Rebase
 ###Bounty Reward: 7500 ion
 
 **ion-PrivateSend:** Based on Dash, in its current implementation it adds privacy to transactions by combining identical inputs from multiple users into a single transaction with several outputs. Due to the identical inputs, transactions usually cannot be directly traced, obfuscating the flow of funds.
@@ -105,7 +105,7 @@ Ionomy.com will provide hosting/vps for this project. (You may bring your own ho
 
 ***
 
-##ion-InstantSend
+##ion-InstantSend - Delivered in ION 2.0 Rebase
 ###Bounty Reward: 5000 ion
 
 **ion-InstantSend:** Leveraging masternodes implement InstantSend. Based on Dash, InstantSend  is a service that allows for near-instant transactions. Through this system, inputs can be locked to only specific transactions and verified by consensus of the Masternode network. 
